@@ -70,12 +70,12 @@ React Native · React Native Paper · Zustand · Axios · `@noble/hashes` · `ex
 
 ```bash
 git clone https://github.com/pirona/ghostposter.git
-cd ghost-poster
+cd ghostposter
 npm install
 npx expo run:android   # requires Android Studio or a connected device
 ```
 
-To build a signed release APK or publish a new version, see the [Build Local](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Build-Local) · [↗ GitHub](https://github.com/pirona/ghostposter/wiki/Build-Local) and [Release](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Release) · [↗ GitHub](https://github.com/pirona/ghostposter/wiki/Release) wiki pages.
+To build a signed release APK or publish a new version, see the [Build Local](https://github.com/pirona/ghostposter/wiki/Build-Local) and [Release](https://github.com/pirona/ghostposter/wiki/Release) wiki pages.
 
 ---
 
@@ -95,18 +95,16 @@ The tool amplifies. It doesn't invent what you don't already know how to think.
 
 ## Documentation
 
-Full documentation: [Gitea wiki](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki) · [GitHub wiki](https://github.com/pirona/ghostposter/wiki)
+Full documentation: [GitHub wiki](https://github.com/pirona/ghostposter/wiki)
 
-| Page | Gitea | GitHub |
-|------|-------|--------|
-| Architecture | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Architecture) | [↗](https://github.com/pirona/ghostposter/wiki/Architecture) |
-| Setup | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Setup) | [↗](https://github.com/pirona/ghostposter/wiki/Setup) |
-| Build Local | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Build-Local) | [↗](https://github.com/pirona/ghostposter/wiki/Build-Local) |
-| Release | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Release) | [↗](https://github.com/pirona/ghostposter/wiki/Release) |
-| Ghost API | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Ghost-API) | [↗](https://github.com/pirona/ghostposter/wiki/Ghost-API) |
-| Contributing | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Contributing) | [↗](https://github.com/pirona/ghostposter/wiki/Contributing) |
-| Security | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Security) | [↗](https://github.com/pirona/ghostposter/wiki/Security) |
-| Reverse Proxy | [↗](https://homegit.gyozamancave.fr/billisdead/ghost-poster/wiki/Reverse-Proxy) | [↗](https://github.com/pirona/ghostposter/wiki/Reverse-Proxy) |
+- [Architecture](https://github.com/pirona/ghostposter/wiki/Architecture)
+- [Setup](https://github.com/pirona/ghostposter/wiki/Setup)
+- [Build Local](https://github.com/pirona/ghostposter/wiki/Build-Local)
+- [Release](https://github.com/pirona/ghostposter/wiki/Release)
+- [Ghost API](https://github.com/pirona/ghostposter/wiki/Ghost-API)
+- [Contributing](https://github.com/pirona/ghostposter/wiki/Contributing)
+- [Security](https://github.com/pirona/ghostposter/wiki/Security)
+- [Reverse Proxy](https://github.com/pirona/ghostposter/wiki/Reverse-Proxy)
 
 ---
 
